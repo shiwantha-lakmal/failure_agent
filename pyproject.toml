@@ -1,0 +1,15 @@
+[project]
+name = "failure-agent"
+version = "0.1.0"
+description = "AI agent for analyzing test failures"
+requires-python = ">=3.9"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "gradio",
+    "pypdf",
+    "openai",
+    "openai-agents",
+    "anthropic",
+    "ipython",
+]
